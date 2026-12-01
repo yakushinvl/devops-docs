@@ -12,5 +12,3 @@
 4. GitHub Pages публикует артефакт сборки.
 
 Адрес будущего сайта: `https://yakushinvl.github.io/devops-docs/`.
-
-Тест [битая ссылка](missing-page.md).
